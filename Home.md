@@ -4,13 +4,7 @@ Reads and writes serial data through the Raspberry Pi SPI interface to SDRAM on 
 
 Automatically increments the Column, Row and Memory Bank.  
 
-The SDRAM addressing is configured in swing buffer mode as follows
-
-             |  Reading  |   Writing  |
- Memory Bank |   00      |     10     |
- Memory Bank |   01      |     11     |
- Memory Bank |   10      |     00     |
- Memory Bank |   11      |     10     |
+The SDRAM addressing is configured in swing buffer mode so when reading from Memory Bank 00 it will be writing to Memory bank 10 etc.
 
 Tested successfully at 32Mb/s throughput.
 
